@@ -4,7 +4,7 @@ MongoDB is a document based database. MongoDB Database has four components like 
 <table>
 <tr>
 <th>Relational Database</th>
-<th>NoSQL</th>
+<th>MongoDB</th>
 </tr>
 <tr>
 <th>Database</th>
