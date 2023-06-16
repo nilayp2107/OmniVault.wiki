@@ -24,3 +24,22 @@ MongoDB is a document based database. MongoDB Database has four components like 
 <th>Field</th>
 </tr>
 </table>
+
+# Connect MongoDB with Node.js
+To connect MongoDB using Node.js copy the code:
+<pre>
+<code>const { MongoClient } = require('mongodb');
+
+const url = 'mongodb://127.0.0.1:27017';
+const database = 'Users'
+const client = new MongoClient(url);
+
+async function getData(){
+    let result = await client.connect();
+    let db = result.db(database);
+    let collection = db.collection('superadmins');
+    let response = await collection.find({}).toArray();
+    console.log(response);
+    console.log('connected');
+}</code>
+</pre>
