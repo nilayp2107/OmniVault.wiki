@@ -25,6 +25,13 @@ MongoDB is a document based database. MongoDB Database has four components like 
 </tr>
 </table>
 
+## How to start the MongoDB server
+Go to the mongodb download directory>bin the type the following command.
+<pre>
+<code>./mongod --dbpath /Users/nilaypatel/Documents/MongoDB-data</code>
+</pre>
+
+
 # Connect MongoDB with Node.js
 To connect MongoDB using Node.js copy the code:
 <pre>
