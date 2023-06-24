@@ -21,3 +21,8 @@ Then change the present working directory to omnivault.
 To use modularity we can make components which can be reused when we require. App.vue is the main landing page which is rendered by main.js 
 <br />The we can even include the props to modify page according to the content.
 <br />Vue even supports nested components. 
+
+#### Additional Packages
+<pre>
+<code>$ rpm i vue-router chart.js vux agios vue-chartkick </code>
+</pre>
