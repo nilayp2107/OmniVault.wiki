@@ -26,3 +26,5 @@ To use modularity we can make components which can be reused when we require. Ap
 <pre>
 <code>$ rpm i vue-router chart.js vux agios vue-chartkick </code>
 </pre>
+
+## Vue Router
